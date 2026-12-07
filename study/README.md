@@ -1,35 +1,78 @@
-# Lv.0 2인 스터디
+# Java·Python 2인 스터디
 
-이 공간은 서희와 재민님의 공동 스터디 전용이다. 서희의 개인 학습은 [personal/](../personal/README.md)에서 별도로 계속한다.
-
-목표는 각자 미리 공부하고 같은 문제를 풀어 서로 설명하는 습관이다. 첫 2주는 월·수·금 40분을 제안하며 실제 만나는 시간은 두 사람이 정한다.
+프로그래머스 Lv.0부터 같은 문제를 각자 풀고 서로 설명한다. 공동 스터디 기준 브랜치는 `pair-study`다.
 
 ## 참여자
 
 - 서희: [superparkgit](https://github.com/superparkgit)
 - 재민: [jeaminlim0000](https://github.com/jeaminlim0000)
 
-## 시작하기
+## 진행 방식
 
-1. 첫 주 과제에서 같은 문제를 고른다.
-2. 모임 전에 각자 필요한 문법을 공부하고 문제를 풀어온다. 서희의 준비 공부는 `personal/`에 기록하고 스터디 제출은 이 공간에 남긴다. 언어는 각자 하나를 골라도 된다.
-3. 모임은 5분 준비 결과 확인 → 15분 각자 풀이 설명 → 10분 오답·다른 풀이 비교 → 10분 리뷰·다음 과제 합의로 진행한다. 준비가 부족하면 현장에서 이어 풀어도 된다.
-4. 못 풀어도 시도한 코드와 막힌 부분을 기록하면 참여한 것으로 남긴다. 참여와 온라인 정답은 별개다.
+첫 2주는 주 3회, 회당 40분을 제안하며 실제 일정은 두 사람이 정한다.
 
-## 기록 위치
+모임 전에는 필요한 문법을 공부하고 문제를 풀어 사이트에서 채점한다. 본인 폴더에 코드와 풀이 기록을 올리고 PR을 준비한다. 못 풀었으면 시도한 코드와 막힌 부분을 기록한다.
 
-- `programmers/lv0/<문제번호>/<GitHub 아이디>/`: 본인이 직접 쓴 코드와 `notes.md`.
-- `sessions/`: 공동 질문과 복습 기록.
-- `templates/notes.md`: 개인 기록 양식. 본인 문제 폴더로 복사한다.
-- 저장소의 `algorithms/`: AI가 만든 참고 풀이. 개인 학습 자료 제공은 계속되며 스터디용 직접 풀이로 대신 제출하지 않는다.
-- `../personal/`: 서희 혼자 공부하는 공간으로 스터디 참여자 폴더와 별개다.
-- CS·SQL·수학은 `superparkgit/TIL-ureca-`에서 유지한다. 이 저장소에는 알고리즘과 필요한 문법을 기록한다.
+| 시간 | 내용 |
+|---|---|
+| 5분 | 준비 상황과 제출 결과 확인 |
+| 15분 | 각자 풀이와 사용 문법 설명 |
+| 10분 | 오답 원인과 다른 풀이 비교 |
+| 10분 | 상호 리뷰와 다음 과제 합의 |
 
-## Git 순서
+## Java·Python 사용
 
-최신 `pair-study`를 받은 뒤 `study/<아이디>-<문제번호>` 브랜치를 만든다. 본인 폴더에만 코드를 추가하고 커밋·푸시한 다음 `pair-study`를 대상으로 PR을 연다. 상대가 질문 하나를 남기고, 수정·확인 후 병합한다. 서로의 브랜치와 파일은 덮어쓰지 않는다. `main`은 기존 개인 학습용으로 유지하고, 공동 스터디 결과는 `pair-study`에 모은다. dev 브랜치는 별도로 두지 않는다.
+- 각자 Java 또는 Python으로 풀이한다. 매번 두 언어를 모두 작성할 필요는 없다.
+- Java는 `Solution.java`, Python은 `solution.py`로 저장한다.
+- 다른 언어로 다시 풀었다면 해당 파일도 추가한다.
+- 코드 파일은 직접 풀이한 뒤 추가한다.
 
-추천 커밋: `feat: 두 수의 합 직접 풀이 추가`, `docs: 오답 원인과 복습 기록`.
+## 폴더 구조
+
+```text
+study/
+├── README.md
+├── templates/
+│   └── notes.md
+├── sessions/
+│   └── YYYY-MM-DD.md
+└── programmers/lv0/<문제번호>/
+    ├── README.md
+    ├── superparkgit/
+    │   ├── Solution.java 또는 solution.py
+    │   └── notes.md
+    └── jeaminlim0000/
+        ├── Solution.java 또는 solution.py
+        └── notes.md
+```
+
+- 문제별 `README.md`: 문제 링크와 학습 포인트
+- 각자 폴더: 직접 작성한 코드와 오답·질문
+- `templates/notes.md`: 풀이 기록 양식
+- `sessions/`: 공동 질문·리뷰와 다음 과제
+
+## 브랜치와 리뷰
+
+1. 최신 `pair-study`에서 `study/<아이디>-<문제번호>` 브랜치를 만든다.
+2. 본인 폴더에 코드와 `notes.md`를 추가한다.
+3. 커밋·푸시 후 **base를 `pair-study`**, compare를 본인 작업 브랜치로 지정해 PR을 연다.
+4. 상대가 질문이나 개선 의견을 남긴다.
+5. 수정·확인 후 `pair-study`에 병합한다.
+
+서로의 파일과 브랜치는 덮어쓰지 않는다.
+
+```bash
+git fetch origin
+git switch -c study/superparkgit-120802 origin/pair-study
+# 본인 코드와 풀이 기록 작성 후 실행
+git add study/programmers/lv0/120802/superparkgit/
+git commit -m "feat: 두 수의 합 풀이 추가"
+git push -u origin study/superparkgit-120802
+```
+
+재민님은 브랜치와 폴더의 `superparkgit`을 `jeaminlim0000`으로 바꾼다.
+
+PR 제목 예시: `[Java] 두 수의 합 풀이 - superparkgit`, `[Python] 두 수의 합 풀이 - jeaminlim0000`.
 
 ## 첫 주 과제
 
@@ -38,5 +81,3 @@
 | 1 | [두 수의 합](https://school.programmers.co.kr/learn/courses/30/lessons/120802) | 매개변수·덧셈·반환 | 예정 |
 | 2 | [두 수의 차](https://school.programmers.co.kr/learn/courses/30/lessons/120803) | 뺄셈·음수 | 예정 |
 | 3 | [두 수의 곱](https://school.programmers.co.kr/learn/courses/30/lessons/120804) | 곱셈·자료형 | 예정 |
-
-정답 코드는 첫 도전 자료에 넣지 않는다. 문제 원문 대신 링크와 직접 쓴 요약만 남긴다. 스크린샷은 선택이며 제출 결과 텍스트만으로 충분하다. 개인정보나 문제 본문 전체는 첨부하지 않는다. AI나 검색 도움을 받았다면 그 부분을 기록한다.
