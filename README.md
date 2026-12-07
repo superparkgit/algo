@@ -1,23 +1,19 @@
-# Python + Java 알고리즘 공부 기록
+# Python · Java 학습 기록
 
-Python과 Java 문법 및 백준·프로그래머스 알고리즘을 공부하는 저장소입니다.
+혼자 하는 공부와 2인 스터디를 나누어 기록합니다. 아래 제목을 눌러 설명과 풀이 현황을 펼칠 수 있습니다.
 
-## 혼자 공부와 2인 스터디
+<details>
+<summary><strong>혼자 하는 스터디 · 서희</strong></summary>
 
-두 활동은 별도로 진행하며 서로의 진도를 대체하지 않습니다.
+Python·Java 문법과 알고리즘을 공부하고 풀이·오답을 기록합니다. 기존 개인 풀이 현황은 아래에 유지합니다.
 
-| 공간 | 목적 | 기록 주체 |
-|---|---|---|
-| `algorithms/`, `grammar/` | 매일 제공하는 알고리즘·문법 참고 자료 | AI가 작성한 자료는 해당 사실과 검증 범위를 표시 |
-| [personal/](personal/README.md) | 서희 혼자 공부한 풀이·문법 연습·오답 | 서희가 실제로 수행한 내용 |
-| [study/](study/README.md) | 서희와 재민님의 별도 Lv.0 스터디 | 각자 사전 학습한 뒤 작성한 풀이와 상호 리뷰 |
+- 브랜치: `main`
+- `algorithms/`: 날짜·문제별 코드와 풀이 설명
+- `grammar/`: 문법 학습 자료
+- `personal/`: 직접 작성한 추가 연습·오답
+- CS·SQL·편입수학: [TIL-ureca-](https://github.com/superparkgit/TIL-ureca-)
 
-혼자 하는 Python·Java 학습은 계속합니다. 스터디에서는 합의한 문제를 별도로 준비합니다.
-CS·SQL·편입수학 개인 학습 자료와 복습은 `superparkgit/TIL-ureca-`에서 이어갑니다.
-참고 자료가 생성된 것과 개인 학습 완료·온라인 정답은 구분합니다.
-과거 Python 누락분은 아직 보완하지 않았습니다.
-
-## 매일 진행 방식
+### 매일 진행 방식
 
 1. 전날 복습 퀴즈
 2. 오늘의 문법 설명
@@ -27,7 +23,7 @@ CS·SQL·편입수학 개인 학습 자료와 복습은 `superparkgit/TIL-ureca-
 6. 시험(힌트 없이 진행)
 7. 채점 및 오답 기록
 
-## 문법 집중 과정
+### 문법 집중 과정
 
 | 일차 | 학습 주제 | 시험 범위 |
 |---|---|---|
@@ -39,7 +35,7 @@ CS·SQL·편입수학 개인 학습 자료와 복습은 `superparkgit/TIL-ureca-
 문법 과정이 끝나면 시간복잡도, 완전탐색, 정렬, 해시, 스택·큐,
 DFS·BFS, 그리디, 동적 계획법 순으로 공부한다.
 
-## 채점 원칙
+### 채점 원칙
 
 - 매일 시험은 100점 만점이다.
 - 정답 여부뿐 아니라 풀이 설명, 문법 정확성, 코드 가독성도 평가한다.
@@ -47,36 +43,7 @@ DFS·BFS, 그리디, 동적 계획법 순으로 공부한다.
 - 틀린 문제는 다음 날 복습하고, 3일 뒤 다시 풀어 숙달 여부를 확인한다.
 - Python과 Java를 각각 평가한다.
 
-## 파일 구조
-
-```text
-algo/
-├── README.md
-├── progress.md
-├── grammar/
-│   └── day01.md
-├── personal/                 # 서희 혼자 직접 공부한 기록
-├── study/                    # 재민님과 별도 스터디
-└── algorithms/
-    ├── README.md
-    └── YYYY-MM-DD-problem-name/
-        ├── README.md
-        ├── solution.py
-        └── Solution.java
-```
-
-- `progress.md`: 점수와 오답 누적 기록
-- `grammar/`: 문법 수업, 연습문제, 시험지
-- `algorithms/`: 날짜별 알고리즘 문제와 Python·Java 풀이
-
-## 매일 알고리즘 기록 방법
-
-1. `algorithms/날짜-문제명/` 폴더를 만든다.
-2. `README.md`에 문제 링크, 핵심 조건, 풀이 아이디어, 복잡도를 기록한다.
-3. `solution.py`와 `Solution.java`에 같은 문제의 풀이를 작성한다.
-4. 채점 결과와 실수는 `progress.md`에 기록한다.
-
-## 알고리즘 풀이 현황
+### 개인 알고리즘 풀이 현황
 
 | 날짜 | 문제 | 난이도 | Python | Java |
 |---|---|---|---|---|
@@ -114,3 +81,57 @@ algo/
 | 2026-10-26 | [문자열 집합](algorithms/2026-10-26-boj-14425/README.md) | HashSet 조회 | - | 로컬 테스트 완료 |
 | 2026-10-27 | [듣보잡](algorithms/2026-10-27-boj-1764/README.md) | 집합·결과 정렬 | - | 로컬 테스트 완료 |
 | 2026-10-31 | [대칭 차집합](algorithms/2026-10-31-boj-1269/README.md) | 집합 개수 복습 | - | 로컬 테스트 완료 |
+
+</details>
+
+<details>
+<summary><strong>2인 스터디 · 서희 & 재민</strong></summary>
+
+프로그래머스 Lv.0부터 같은 문제를 각자 풀고 서로 리뷰합니다.
+
+| 참여자 | GitHub |
+|---|---|
+| 서희 | [superparkgit](https://github.com/superparkgit) |
+| 재민 | [jeaminlim0000](https://github.com/jeaminlim0000) |
+
+### 알고리즘 풀이 현황
+
+| 회차 | 문제 | 핵심 문법 | 서희 | 재민 | 상호 리뷰 |
+|---|---|---|---|---|---|
+| 1 | [두 수의 합](study/programmers/lv0/120802/README.md) | 매개변수·덧셈·반환 | [미시작](study/programmers/lv0/120802/superparkgit/notes.md) | [미시작](study/programmers/lv0/120802/jeaminlim0000/notes.md) | 대기 |
+| 2 | [두 수의 차](study/programmers/lv0/120803/README.md) | 뺄셈·음수 | [미시작](study/programmers/lv0/120803/superparkgit/notes.md) | [미시작](study/programmers/lv0/120803/jeaminlim0000/notes.md) | 대기 |
+| 3 | [두 수의 곱](study/programmers/lv0/120804/README.md) | 곱셈·자료형 | [미시작](study/programmers/lv0/120804/superparkgit/notes.md) | [미시작](study/programmers/lv0/120804/jeaminlim0000/notes.md) | 대기 |
+
+상태는 `미시작 → 풀이 중 → 제출 정답`으로 갱신합니다. 정답 전에는 `오답`, `시간 초과`, `로컬 테스트 완료` 등 실제 상태를 적습니다. 언어가 정해지면 `Java · 풀이 중`처럼 함께 표시합니다. 리뷰는 두 사람의 PR 확인 후 `완료`로 바꿉니다.
+
+### 진행 순서
+
+1. **준비:** 각자 필요한 문법을 공부하고 같은 문제를 풉니다.
+2. **제출:** 사이트에서 채점하고 본인 폴더에 코드와 풀이 기록을 올립니다.
+3. **리뷰:** 서로 풀이를 설명하고 질문·개선 의견을 남깁니다.
+4. **복습:** 오답을 수정하고 다음 과제를 정합니다.
+
+Java는 `Solution.java`, Python은 `solution.py`로 저장합니다. 각자 한 언어를 선택해도 됩니다.
+
+### 폴더
+
+```text
+study/
+├── README.md                         운영 안내
+├── templates/notes.md                풀이 기록 양식
+├── sessions/                         모임 기록
+└── programmers/lv0/<문제번호>/
+    ├── README.md                     문제 링크·학습 포인트
+    ├── superparkgit/                 서희 코드·풀이 기록
+    └── jeaminlim0000/                재민 코드·풀이 기록
+```
+
+### 브랜치 · PR
+
+`pair-study` → `study/<아이디>-<문제번호>` → PR → 상대 리뷰 → `pair-study`에 병합
+
+**PR base는 `pair-study`**로 지정합니다.
+
+[자세한 운영 방법](study/README.md) · [풀이 기록 양식](study/templates/notes.md) · [모임 기록](study/sessions/)
+
+</details>
