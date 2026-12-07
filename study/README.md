@@ -4,6 +4,11 @@
 
 목표는 각자 미리 공부하고 같은 문제를 풀어 서로 설명하는 습관이다. 첫 2주는 월·수·금 40분을 제안하며 실제 만나는 시간은 두 사람이 정한다.
 
+## 참여자
+
+- 서희: [superparkgit](https://github.com/superparkgit)
+- 재민: [jeaminlim0000](https://github.com/jeaminlim0000)
+
 ## 시작하기
 
 1. 첫 주 과제에서 같은 문제를 고른다.
