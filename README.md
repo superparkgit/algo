@@ -1,45 +1,28 @@
-# Java · Python 2인 스터디
+# 알고리즘 데일리 과제
 
-서희(`superparkgit`)와 재민(`jeaminlim0000`)이 프로그래머스 Lv.0부터 **각 문제를 Java와 Python으로 모두** 풉니다.
+매일 프로그래머스 문제를 하나씩 올립니다. **Lv.0 → Lv.1 → Lv.2 순서**로 진행합니다.
 
-## 브랜치
+- 이 저장소: 문제 링크·직접 요약·학습 포인트·진행 상태
+- [TIL-ureca-](https://github.com/superparkgit/TIL-ureca-): Java·Python 풀이 코드와 설명, CS·Java·Spring·편입수학 데일리 공부
+- 재민님과 공동 스터디는 [pair-study](https://github.com/superparkgit/algo/tree/pair-study)에서 별도로 진행합니다.
 
-- `main`: 혼자 하는 공부
-- `pair-study`: 둘이 하는 스터디
+## 오늘까지의 과제
 
-두 공부는 브랜치로 구분합니다. 스터디 기록은 `pair-study`에 모읍니다.
-
-## 공부 방법
-
-1. 같은 문제를 각자 Java와 Python으로 풉니다.
-2. 사이트에 두 언어로 제출하고 오답을 수정합니다.
-3. 본인 폴더에 코드 두 개와 배운 점을 올립니다.
-4. 서로 코드를 설명하고 질문을 남깁니다.
-
-## 파일 위치
-
-```text
-study/programmers/lv0/<문제번호>/
-├── superparkgit/
-│   ├── Solution.java
-│   ├── solution.py
-│   └── notes.md
-└── jeaminlim0000/
-    ├── Solution.java
-    ├── solution.py
-    └── notes.md
-```
-
-`notes.md`에는 Java 결과, Python 결과, 막힌 점을 짧게 적습니다. 아직 풀지 않은 코드 파일은 미리 만들지 않습니다.
-
-## 풀이 현황
-
-| 문제 | 서희 Java | 서희 Python | 재민 Java | 재민 Python |
+| 날짜 | 레벨 | 문제 | Java 직접 풀이 | Python 직접 풀이 |
 |---|---|---|---|---|
-| [두 수의 합](study/programmers/lv0/120802/README.md) | 미시작 | 미시작 | 미시작 | 미시작 |
-| [두 수의 차](study/programmers/lv0/120803/README.md) | 미시작 | 미시작 | 미시작 | 미시작 |
-| [두 수의 곱](study/programmers/lv0/120804/README.md) | 미시작 | 미시작 | 미시작 | 미시작 |
+| 2026-12-08 | Lv.0 | [두 수의 합](problems/lv0/120802/README.md) | 미확인 | 미확인 |
 
-## Git 사용
+매일 실제 추가한 과제와 함께 이 표를 갱신합니다. 기존 학습 자료 생성 여부만으로 직접 풀이를 완료 처리하지 않습니다.
 
-최신 `pair-study`에서 본인 작업 브랜치를 만들고, 본인 폴더만 수정합니다. PR 대상은 `pair-study`로 지정하고 상대가 리뷰합니다. 작업 브랜치는 제출용이며 별도 공부 공간이 아닙니다.
+## 레벨 올리는 기준
+
+1. 현재 레벨의 문제 목록을 사이트에서 확인하고 아직 출제하지 않은 문제를 하루 하나 추가합니다.
+2. 실제 풀이·제출 결과를 확인해 Java와 Python의 진행 상태를 기록합니다.
+3. 현재 레벨의 전체 대상 문제를 두 언어로 모두 풀었다는 확인이 있어야 다음 레벨로 넘어갑니다.
+4. 전체 목록을 확인하지 못했거나 미완료 문제가 있으면 레벨 완료로 표시하지 않습니다.
+
+## 폴더
+
+`problems/lv0/<문제번호>/README.md`에 과제를 올립니다. 새 데일리 정답 코드는 TIL에만 올립니다.
+
+기존 `algorithms/`의 과거 풀이 기록은 보존합니다. 새로운 과제 운영은 위 표에서 시작하며 과거 완료 기록을 삭제하거나 초기화하지 않습니다.
