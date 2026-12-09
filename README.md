@@ -38,8 +38,10 @@ study/programmers/lv0/<문제번호>/
 | 문제 | 서희 Java | 서희 Python | 재민 Java | 재민 Python |
 |---|---|---|---|---|
 | [두 수의 합](study/programmers/lv0/120802/README.md) | [통과 · 본인 보고](study/programmers/lv0/120802/superparkgit/notes.md) | [100점 · 사진 확인](study/programmers/lv0/120802/superparkgit/notes.md) | [샘플 2/2 · 작업 브랜치](https://github.com/superparkgit/algo/blob/study/jeaminlim0000-120802/study/programmers/lv0/120802/jeaminlim0000/notes.md) | [샘플 2/2 · 작업 브랜치](https://github.com/superparkgit/algo/blob/study/jeaminlim0000-120802/study/programmers/lv0/120802/jeaminlim0000/notes.md) |
-| [두 수의 차](study/programmers/lv0/120803/README.md) | 미시작 | 미시작 | 미시작 | 미시작 |
-| [두 수의 곱](study/programmers/lv0/120804/README.md) | 미시작 | 미시작 | 미시작 | 미시작 |
+| [두 수의 차](study/programmers/lv0/120803/README.md) | [샘플 2/2](study/programmers/lv0/120803/superparkgit/notes.md) | [샘플 2/2](study/programmers/lv0/120803/superparkgit/notes.md) | 미시작 | 미시작 |
+| [두 수의 곱](study/programmers/lv0/120804/README.md) | [샘플 2/2](study/programmers/lv0/120804/superparkgit/notes.md) | [샘플 2/2](study/programmers/lv0/120804/superparkgit/notes.md) | 미시작 | 미시작 |
+| [숫자 비교하기](study/programmers/lv0/120807/README.md) | [샘플 3/3](study/programmers/lv0/120807/superparkgit/notes.md) | [샘플 3/3](study/programmers/lv0/120807/superparkgit/notes.md) | 기록 미반영 | 기록 미반영 |
+| [몫 구하기](study/programmers/lv0/120805/README.md) | [100점 · 사진 확인](study/programmers/lv0/120805/superparkgit/notes.md) | [샘플 2/2](study/programmers/lv0/120805/superparkgit/notes.md) | 기록 미반영 | 기록 미반영 |
 
 서희는 풀이 기록·사진이 반영됐으며 코드 파일 두 개는 아직 없습니다. Java 첨부 사진은 샘플 2/2 성공 화면으로, 최종 통과는 본인 보고입니다. 재민님은 작업 브랜치에 코드·사진·기록이 있으나 공동 브랜치 반영 전이며, 확인된 기록은 샘플 2/2입니다. 샘플 성공과 최종 채점 정답은 구분합니다.
 
