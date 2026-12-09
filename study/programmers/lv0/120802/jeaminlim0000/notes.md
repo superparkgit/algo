@@ -2,13 +2,13 @@
 
 - 작성자: jeaminlim0000
 - 문제 링크: [두 수의 합 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/120802)
-- Java 결과: 샘플 테스트 2/2 통과
+- Java 결과: 100점
 
-  ![Java 샘플 테스트 결과](https://raw.githubusercontent.com/superparkgit/algo/2ad50d30da5e0a0e21a3b55c05443ed45a597bc8/study/programmers/lv0/120802/jeaminlim0000/java-result.png)
+  ![Java 채점 결과 100점](https://github.com/user-attachments/assets/99a7a3d3-0711-42c8-8b19-5b43f65fc63b)
 
-- Python 결과: 샘플 테스트 2/2 통과
+- Python 결과: 100점
 
-  ![Python 샘플 테스트 결과](https://raw.githubusercontent.com/superparkgit/algo/2ad50d30da5e0a0e21a3b55c05443ed45a597bc8/study/programmers/lv0/120802/jeaminlim0000/python-result.png)
+  ![Python 채점 결과 100점](https://github.com/user-attachments/assets/95fa7311-b844-4b62-a0f2-676be72a069a)
 
 - 상태: 완료
 
