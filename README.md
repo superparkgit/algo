@@ -42,13 +42,31 @@ study/programmers/lv0/<문제번호>/
 
 정답을 직접 작성하기 전에는 문제 안내만 확인합니다. TIL의 AI 참고 자료와 직접 작성한 코드는 구분합니다.
 
-## 올리는 순서
+## 브랜치 4개 · 계속 재사용
 
-1. 각자 작업 브랜치에서 본인 폴더에 Java·Python 코드와 사진·notes.md를 추가합니다.
-2. PR 대상은 **pair-study**로 정합니다.
-3. 서로 리뷰하고 pair-study에 병합합니다. main으로 보내지 않습니다.
-4. 작업 브랜치는 재사용하되 다음 작업 전 최신 pair-study를 반영합니다.
+| 브랜치 | 역할 | 직접 파일을 올리는 사람 |
+|---|---|---|
+| `main` | 저장소 안내와 pair-study 위치 링크 | 평소 작업하지 않음 |
+| `pair-study` | 문제·두 사람 풀이·사진·진행 현황을 모으는 공동본 | PR을 검토한 뒤 병합 |
+| `study/seohee` | 서희 풀이·사진·기록과 자동 과제 작업 | 서희·자동 과제 |
+| `study/jaemin` | 재민 풀이·사진·기록 작업 | 재민 |
 
-매일 새 과제 역시 pair-study 대상 PR로 올립니다. main은 위치 안내만 제공하고 두 기준 브랜치를 통째로 합치지 않습니다.
+브랜치는 문제마다 새로 만들지 않고 계속 사용합니다. 재민님의 브랜치는 `study/jaemin`, 실제 GitHub 아이디와 폴더는 **jeaminlim0000**입니다.
+
+## 파일 업로드 → PR → 다음 작업
+
+1. **작업 전:** 본인 브랜치에 최신 pair-study 내용을 반영합니다. 다른 사람이 올린 미병합 변경은 덮어쓰지 않습니다.
+2. **업로드:** 본인 브랜치를 선택하고 `study/programmers/lv0/<문제번호>/<본인 GitHub 아이디>/`로 들어갑니다.
+3. **파일 저장:** `Solution.java`, `solution.py`, `java-result.png`, `python-result.png`, `notes.md`를 작성한 만큼 올립니다. 웹에서는 **Add file → Upload files**, 기록 수정은 notes.md의 연필 버튼을 사용합니다.
+4. **커밋:** **Commit directly to 본인 작업 브랜치**를 선택합니다. 새 브랜치를 또 만들지 않습니다. 같은 브랜치에 열린 PR이 있으면 새 커밋이 자동으로 추가됩니다.
+5. **PR:** **base는 pair-study**, **compare는 본인 브랜치**로 지정합니다. main을 선택하지 않습니다.
+6. **리뷰·병합:** 상대가 결과·코드·질문을 확인하고, 수정 후 pair-study에 병합합니다. 검증된 범위만 현황 표에 반영합니다.
+7. **다음 문제:** 작업 브랜치를 삭제하지 않고, 다시 최신 pair-study를 반영해 이어서 사용합니다.
+
+PR 제목 예시: `[풀이] 몫 구하기 Java·Python - 재민`. PR 본문에는 문제 링크·실제 결과·배운 문법·리뷰 질문을 적습니다.
+
+사진은 notes.md에 `![Java 결과](java-result.png)`처럼 연결합니다. 샘플 테스트와 최종 채점 100점을 구분해서 기록합니다.
+
+최신 내용 반영 명령어와 화면별 설명은 [업로드·PR 상세 안내](study/README.md)를 참고합니다. 매일 새 과제도 기존 study/seohee를 사용해 pair-study 대상 PR로 올립니다.
 
 [운영 안내](study/README.md) · [풀이 기록 양식](study/templates/notes.md)
