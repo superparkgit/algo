@@ -25,9 +25,9 @@
 | 2026-12-09 | [몫 구하기](study/programmers/lv0/120805/README.md) | [최종 채점 100점](study/programmers/lv0/120805/superparkgit/notes.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120805/superparkgit/notes.md) | [100점](study/programmers/lv0/120805/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120805/jeaminlim0000/notes.md) |
 | 2026-12-09 | [숫자 비교하기](study/programmers/lv0/120807/README.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120807/superparkgit/notes.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120807/superparkgit/notes.md) | [100점](study/programmers/lv0/120807/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120807/jeaminlim0000/notes.md) |
 | 2026-12-09 | [나머지 구하기](study/programmers/lv0/120810/README.md) | 미확인 | 미확인 | [100점](study/programmers/lv0/120810/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120810/jeaminlim0000/notes.md) |
-| 2026-12-10 | [나이 출력](study/programmers/lv0/120820/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
-| 2026-12-10 | [각도기](study/programmers/lv0/120829/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
-| 2026-12-10 | [양꼬치](study/programmers/lv0/120830/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-10 | [나이 출력](study/programmers/lv0/120820/README.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120820/superparkgit/notes.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120820/superparkgit/notes.md) | 미확인 | 미확인 |
+| 2026-12-10 | [각도기](study/programmers/lv0/120829/README.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120829/superparkgit/notes.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120829/superparkgit/notes.md) | 미확인 | 미확인 |
+| 2026-12-10 | [양꼬치](study/programmers/lv0/120830/README.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120830/superparkgit/notes.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120830/superparkgit/notes.md) | 미확인 | 미확인 |
 
 현황은 기존 notes.md에 적힌 결과를 연결했습니다. 본인 보고·샘플 테스트·최종 채점 사진의 범위는 각 기록에서 구분합니다. 미확인은 아직 반영된 기록이 없다는 뜻으로, 미풀이를 단정하지 않습니다.
 
