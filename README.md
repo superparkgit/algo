@@ -1,45 +1,72 @@
 # Java · Python 2인 스터디
 
-서희(`superparkgit`)와 재민(`jeaminlim0000`)이 프로그래머스 Lv.0부터 **각 문제를 Java와 Python으로 모두** 풉니다.
+서희(`superparkgit`)와 재민(`jeaminlim0000`)의 **문제·풀이·사진·진행 현황을 모두 pair-study에 모읍니다.**
 
-## 브랜치
+## 매일 과제
 
-- `main`: 혼자 하는 공부
-- `pair-study`: 둘이 하는 스터디
+- 매일 아침 7시, 현재 레벨에서 중복·기완료를 제외한 **3문제**를 추가합니다.
+- 각자 같은 문제를 Java와 Python으로 모두 풀고 결과를 기록합니다.
+- **Lv.0 전체 완료 → Lv.1 전체 완료 → Lv.2** 순서로 한 단계씩 진행합니다.
+- 참고 코드 생성과 샘플 통과를 최종 정답·레벨 완료로 간주하지 않습니다.
 
-두 공부는 브랜치로 구분합니다. 스터디 기록은 `pair-study`에 모읍니다.
+## 오늘의 3문제 · 2026-12-10
 
-## 공부 방법
+1. [나이 출력](study/programmers/lv0/120820/README.md)
+2. [각도기](study/programmers/lv0/120829/README.md)
+3. [양꼬치](study/programmers/lv0/120830/README.md)
 
-1. 같은 문제를 각자 Java와 Python으로 풉니다.
-2. 사이트에 두 언어로 제출하고 오답을 수정합니다.
-3. 본인 폴더에 코드 두 개와 배운 점을 올립니다.
-4. 서로 코드를 설명하고 질문을 남깁니다.
+## 과제 · 풀이 현황
 
-## 파일 위치
+| 출제일 | 문제 | 서희 Java | 서희 Python | 재민 Java | 재민 Python |
+|---|---|---|---|---|---|
+| 기존 과제 | [두 수의 합](study/programmers/lv0/120802/README.md) | [통과](study/programmers/lv0/120802/superparkgit/notes.md) | [통과](study/programmers/lv0/120802/superparkgit/notes.md) | [100점](study/programmers/lv0/120802/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120802/jeaminlim0000/notes.md) |
+| 기존 과제 | [두 수의 차](study/programmers/lv0/120803/README.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120803/superparkgit/notes.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120803/superparkgit/notes.md) | [미확인](study/programmers/lv0/120803/jeaminlim0000/notes.md) | [미확인](study/programmers/lv0/120803/jeaminlim0000/notes.md) |
+| 기존 과제 | [두 수의 곱](study/programmers/lv0/120804/README.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120804/superparkgit/notes.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120804/superparkgit/notes.md) | [미확인](study/programmers/lv0/120804/jeaminlim0000/notes.md) | [미확인](study/programmers/lv0/120804/jeaminlim0000/notes.md) |
+| 2026-12-09 | [몫 구하기](study/programmers/lv0/120805/README.md) | [최종 채점 100점](study/programmers/lv0/120805/superparkgit/notes.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120805/superparkgit/notes.md) | [100점](study/programmers/lv0/120805/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120805/jeaminlim0000/notes.md) |
+| 2026-12-09 | [숫자 비교하기](study/programmers/lv0/120807/README.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120807/superparkgit/notes.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120807/superparkgit/notes.md) | [100점](study/programmers/lv0/120807/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120807/jeaminlim0000/notes.md) |
+| 2026-12-09 | [나머지 구하기](study/programmers/lv0/120810/README.md) | 미확인 | 미확인 | [100점](study/programmers/lv0/120810/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120810/jeaminlim0000/notes.md) |
+| 2026-12-10 | [나이 출력](study/programmers/lv0/120820/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-10 | [각도기](study/programmers/lv0/120829/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-10 | [양꼬치](study/programmers/lv0/120830/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+
+현황은 기존 notes.md에 적힌 결과를 연결했습니다. 본인 보고·샘플 테스트·최종 채점 사진의 범위는 각 기록에서 구분합니다. 미확인은 아직 반영된 기록이 없다는 뜻으로, 미풀이를 단정하지 않습니다.
+
+## 폴더
 
 ```text
 study/programmers/lv0/<문제번호>/
-├── superparkgit/
-│   ├── Solution.java
-│   ├── solution.py
-│   └── notes.md
-└── jeaminlim0000/
-    ├── Solution.java
-    ├── solution.py
-    └── notes.md
+├── README.md             문제 안내
+├── superparkgit/         서희 코드·사진·notes.md
+└── jeaminlim0000/        재민 코드·사진·notes.md
 ```
 
-`notes.md`에는 Java 결과, Python 결과, 막힌 점을 짧게 적습니다. 아직 풀지 않은 코드 파일은 미리 만들지 않습니다.
+정답을 직접 작성하기 전에는 문제 안내만 확인합니다. TIL의 AI 참고 자료와 직접 작성한 코드는 구분합니다.
 
-## 풀이 현황
+## 브랜치 4개 · 계속 재사용
 
-| 문제 | 서희 Java | 서희 Python | 재민 Java | 재민 Python |
-|---|---|---|---|---|
-| [두 수의 합](study/programmers/lv0/120802/README.md) | 미시작 | 미시작 | 미시작 | 미시작 |
-| [두 수의 차](study/programmers/lv0/120803/README.md) | 미시작 | 미시작 | 미시작 | 미시작 |
-| [두 수의 곱](study/programmers/lv0/120804/README.md) | 미시작 | 미시작 | 미시작 | 미시작 |
+| 브랜치 | 역할 | 직접 파일을 올리는 사람 |
+|---|---|---|
+| `main` | 저장소 안내와 pair-study 위치 링크 | 평소 작업하지 않음 |
+| `pair-study` | 문제·두 사람 풀이·사진·진행 현황을 모으는 공동본 | PR을 검토한 뒤 병합 |
+| `study/seohee` | 서희 풀이·사진·기록과 자동 과제 작업 | 서희·자동 과제 |
+| `study/jaemin` | 재민 풀이·사진·기록 작업 | 재민 |
 
-## Git 사용
+브랜치는 문제마다 새로 만들지 않고 계속 사용합니다. 재민님의 브랜치는 `study/jaemin`, 실제 GitHub 아이디와 폴더는 **jeaminlim0000**입니다.
 
-최신 `pair-study`에서 본인 작업 브랜치를 만들고, 본인 폴더만 수정합니다. PR 대상은 `pair-study`로 지정하고 상대가 리뷰합니다. 작업 브랜치는 제출용이며 별도 공부 공간이 아닙니다.
+## 파일 업로드 → PR → 다음 작업
+
+1. **작업 전:** 본인 브랜치에 최신 pair-study 내용을 반영합니다. 다른 사람이 올린 미병합 변경은 덮어쓰지 않습니다.
+2. **업로드:** 본인 브랜치를 선택하고 `study/programmers/lv0/<문제번호>/<본인 GitHub 아이디>/`로 들어갑니다.
+3. **파일 저장:** `Solution.java`, `solution.py`, `java-result.png`, `python-result.png`, `notes.md`를 작성한 만큼 올립니다. 웹에서는 **Add file → Upload files**, 기록 수정은 notes.md의 연필 버튼을 사용합니다.
+4. **커밋:** **Commit directly to 본인 작업 브랜치**를 선택합니다. 새 브랜치를 또 만들지 않습니다. 같은 브랜치에 열린 PR이 있으면 새 커밋이 자동으로 추가됩니다.
+5. **PR:** **base는 pair-study**, **compare는 본인 브랜치**로 지정합니다. main을 선택하지 않습니다.
+6. **리뷰·병합:** 상대가 결과·코드·질문을 확인하고, 수정 후 pair-study에 병합합니다. 검증된 범위만 현황 표에 반영합니다.
+7. **다음 문제:** 작업 브랜치를 삭제하지 않고, 다시 최신 pair-study를 반영해 이어서 사용합니다.
+
+PR 제목 예시: `[풀이] 몫 구하기 Java·Python - 재민`. PR 본문에는 문제 링크·실제 결과·배운 문법·리뷰 질문을 적습니다.
+
+사진은 notes.md에 `![Java 결과](java-result.png)`처럼 연결합니다. 샘플 테스트와 최종 채점 100점을 구분해서 기록합니다.
+
+최신 내용 반영 명령어와 화면별 설명은 [업로드·PR 상세 안내](study/README.md)를 참고합니다. 매일 새 과제도 기존 study/seohee를 사용해 pair-study 대상 PR로 올립니다.
+
+[운영 안내](study/README.md) · [풀이 기록 양식](study/templates/notes.md)

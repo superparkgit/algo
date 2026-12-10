@@ -2,13 +2,13 @@
 
 - 작성자: jeaminlim0000
 - 문제 링크: [두 수의 합 구하기](https://school.programmers.co.kr/learn/courses/30/lessons/120802)
-- Java 결과: 샘플 테스트 2/2 통과
+- Java 결과: 100점
 
-  ![Java 샘플 테스트 결과](java-result.png)
+  ![Java 채점 결과 100점](https://github.com/user-attachments/assets/99a7a3d3-0711-42c8-8b19-5b43f65fc63b)
 
-- Python 결과: 샘플 테스트 2/2 통과
+- Python 결과: 100점
 
-  ![Python 샘플 테스트 결과](python-result.png)
+  ![Python 채점 결과 100점](https://github.com/user-attachments/assets/95fa7311-b844-4b62-a0f2-676be72a069a)
 
 - 상태: 완료
 
@@ -36,3 +36,15 @@ Java에서 큰따옴표로 쓴 `"1"`은 `String`이고, 작은따옴표로 쓴 `
 ## 상대에게 물어볼 질문
 
 ## 다음 복습
+
+## 이전 샘플 테스트 기록
+
+최종 100점 채점 전에 작업 브랜치에 기록했던 샘플 테스트 2/2 통과 사진도 보존한다. 위의 최종 채점 결과와 구분한다.
+
+### Java 샘플
+
+![Java 샘플 테스트 결과](java-result.png)
+
+### Python 샘플
+
+![Python 샘플 테스트 결과](python-result.png)
