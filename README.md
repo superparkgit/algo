@@ -9,11 +9,11 @@
 - **Lv.0 전체 완료 → Lv.1 전체 완료 → Lv.2** 순서로 한 단계씩 진행합니다.
 - 참고 코드 생성과 샘플 통과를 최종 정답·레벨 완료로 간주하지 않습니다.
 
-## 오늘의 3문제 · 2026-12-10
+## 오늘의 3문제 · 2026-12-15
 
-1. [나이 출력](study/programmers/lv0/120820/README.md)
-2. [각도기](study/programmers/lv0/120829/README.md)
-3. [양꼬치](study/programmers/lv0/120830/README.md)
+1. [자릿수 더하기](study/programmers/lv0/120906/README.md)
+2. [제곱수 판별하기](study/programmers/lv0/120909/README.md)
+3. [세균 증식](study/programmers/lv0/120910/README.md)
 
 ## 과제 · 풀이 현황
 
@@ -25,9 +25,24 @@
 | 2026-12-09 | [몫 구하기](study/programmers/lv0/120805/README.md) | [최종 채점 100점](study/programmers/lv0/120805/superparkgit/notes.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120805/superparkgit/notes.md) | [100점](study/programmers/lv0/120805/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120805/jeaminlim0000/notes.md) |
 | 2026-12-09 | [숫자 비교하기](study/programmers/lv0/120807/README.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120807/superparkgit/notes.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120807/superparkgit/notes.md) | [100점](study/programmers/lv0/120807/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120807/jeaminlim0000/notes.md) |
 | 2026-12-09 | [나머지 구하기](study/programmers/lv0/120810/README.md) | 미확인 | 미확인 | [100점](study/programmers/lv0/120810/jeaminlim0000/notes.md) | [100점](study/programmers/lv0/120810/jeaminlim0000/notes.md) |
-| 2026-12-10 | [나이 출력](study/programmers/lv0/120820/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
-| 2026-12-10 | [각도기](study/programmers/lv0/120829/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
-| 2026-12-10 | [양꼬치](study/programmers/lv0/120830/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-10 | [나이 출력](study/programmers/lv0/120820/README.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120820/superparkgit/notes.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120820/superparkgit/notes.md) | 미확인 | 미확인 |
+| 2026-12-10 | [각도기](study/programmers/lv0/120829/README.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120829/superparkgit/notes.md) | [샘플 테스트 3/3 통과](study/programmers/lv0/120829/superparkgit/notes.md) | 미확인 | 미확인 |
+| 2026-12-10 | [양꼬치](study/programmers/lv0/120830/README.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120830/superparkgit/notes.md) | [샘플 테스트 2/2 통과](study/programmers/lv0/120830/superparkgit/notes.md) | 미확인 | 미확인 |
+| 2026-12-11 | [짝수의 합](study/programmers/lv0/120831/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-11 | [피자 나눠 먹기 (1)](study/programmers/lv0/120814/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-11 | [배열의 평균값](study/programmers/lv0/120817/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-12 | [배열 두 배 만들기](study/programmers/lv0/120809/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-12 | [머쓱이보다 키 큰 사람](study/programmers/lv0/120585/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-12 | [편지](study/programmers/lv0/120898/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-13 | [짝수는 싫어요](study/programmers/lv0/120813/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-13 | [가장 큰 수 찾기](study/programmers/lv0/120899/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-13 | [문자열안에 문자열](study/programmers/lv0/120908/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-14 | [배열 뒤집기](study/programmers/lv0/120821/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-14 | [뒤집힌 문자열](study/programmers/lv0/120822/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-14 | [중복된 숫자 개수](study/programmers/lv0/120583/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-15 | [자릿수 더하기](study/programmers/lv0/120906/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-15 | [제곱수 판별하기](study/programmers/lv0/120909/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-15 | [세균 증식](study/programmers/lv0/120910/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 
 현황은 기존 notes.md에 적힌 결과를 연결했습니다. 본인 보고·샘플 테스트·최종 채점 사진의 범위는 각 기록에서 구분합니다. 미확인은 아직 반영된 기록이 없다는 뜻으로, 미풀이를 단정하지 않습니다.
 
