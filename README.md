@@ -9,11 +9,11 @@
 - **Lv.0 전체 완료 → Lv.1 전체 완료 → Lv.2** 순서로 한 단계씩 진행합니다.
 - 참고 코드 생성과 샘플 통과를 최종 정답·레벨 완료로 간주하지 않습니다.
 
-## 오늘의 3문제 · 2026-12-13
+## 오늘의 3문제 · 2026-12-14
 
-1. [짝수는 싫어요](study/programmers/lv0/120813/README.md)
-2. [가장 큰 수 찾기](study/programmers/lv0/120899/README.md)
-3. [문자열안에 문자열](study/programmers/lv0/120908/README.md)
+1. [배열 뒤집기](study/programmers/lv0/120821/README.md)
+2. [뒤집힌 문자열](study/programmers/lv0/120822/README.md)
+3. [중복된 숫자 개수](study/programmers/lv0/120583/README.md)
 
 ## 과제 · 풀이 현황
 
@@ -37,6 +37,9 @@
 | 2026-12-13 | [짝수는 싫어요](study/programmers/lv0/120813/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 | 2026-12-13 | [가장 큰 수 찾기](study/programmers/lv0/120899/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 | 2026-12-13 | [문자열안에 문자열](study/programmers/lv0/120908/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-14 | [배열 뒤집기](study/programmers/lv0/120821/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-14 | [뒤집힌 문자열](study/programmers/lv0/120822/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-14 | [중복된 숫자 개수](study/programmers/lv0/120583/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 
 현황은 기존 notes.md에 적힌 결과를 연결했습니다. 본인 보고·샘플 테스트·최종 채점 사진의 범위는 각 기록에서 구분합니다. 미확인은 아직 반영된 기록이 없다는 뜻으로, 미풀이를 단정하지 않습니다.
 
