@@ -9,11 +9,11 @@
 - **Lv.0 전체 완료 → Lv.1 전체 완료 → Lv.2** 순서로 한 단계씩 진행합니다.
 - 참고 코드 생성과 샘플 통과를 최종 정답·레벨 완료로 간주하지 않습니다.
 
-## 오늘의 3문제 · 2026-12-15
+## 오늘의 3문제 · 2026-12-16
 
-1. [자릿수 더하기](study/programmers/lv0/120906/README.md)
-2. [제곱수 판별하기](study/programmers/lv0/120909/README.md)
-3. [세균 증식](study/programmers/lv0/120910/README.md)
+1. [가위 바위 보](study/programmers/lv0/120839/README.md)
+2. [특정 문자 제거하기](study/programmers/lv0/120826/README.md)
+3. [문자 반복 출력하기](study/programmers/lv0/120825/README.md)
 
 ## 과제 · 풀이 현황
 
@@ -43,6 +43,9 @@
 | 2026-12-15 | [자릿수 더하기](study/programmers/lv0/120906/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 | 2026-12-15 | [제곱수 판별하기](study/programmers/lv0/120909/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 | 2026-12-15 | [세균 증식](study/programmers/lv0/120910/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-16 | [가위 바위 보](study/programmers/lv0/120839/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-16 | [특정 문자 제거하기](study/programmers/lv0/120826/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-16 | [문자 반복 출력하기](study/programmers/lv0/120825/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 
 현황은 기존 notes.md에 적힌 결과를 연결했습니다. 본인 보고·샘플 테스트·최종 채점 사진의 범위는 각 기록에서 구분합니다. 미확인은 아직 반영된 기록이 없다는 뜻으로, 미풀이를 단정하지 않습니다.
 
