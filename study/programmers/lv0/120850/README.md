@@ -1,0 +1,6 @@
+# 문자열 정렬하기 (1) · Lv.0
+
+- 출제일: 2026-12-22
+- [공식 문제](https://school.programmers.co.kr/learn/courses/30/lessons/120850)
+- 직접 요약: 문자열의 숫자를 골라 정렬한 목록을 반환한다.
+- Java·Python 직접 풀이·사이트 제출 과제. 수행 결과 미확인.
