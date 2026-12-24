@@ -18,11 +18,11 @@
 - 과제·두 사람 풀이·사진·현황·복습 기록은 `pair-study`에 모읍니다. 업로드와 PR 순서는 아래 브랜치 안내를 따릅니다.
 - **Lv.0 전체 완료 → Lv.1 전체 완료 → Lv.2** 순서로 진행합니다. AI 참고 코드·샘플 성공을 최종 채점 또는 레벨 완료로 집계하지 않습니다.
 
-## 오늘의 3문제 · 2026-12-23
+## 오늘의 3문제 · 2026-12-24
 
-1. [소인수분해](study/programmers/lv0/120852/README.md)
-2. [컨트롤 제트](study/programmers/lv0/120853/README.md)
-3. [배열 원소의 길이](study/programmers/lv0/120854/README.md)
+1. [배열의 유사도](study/programmers/lv0/120903/README.md)
+2. [n의 배수 고르기](study/programmers/lv0/120905/README.md)
+3. [369게임](study/programmers/lv0/120891/README.md)
 
 ## 과제 · 풀이 현황
 
@@ -67,6 +67,9 @@
 | 2026-12-23 | [소인수분해](study/programmers/lv0/120852/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 | 2026-12-23 | [컨트롤 제트](study/programmers/lv0/120853/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 | 2026-12-23 | [배열 원소의 길이](study/programmers/lv0/120854/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-24 | [배열의 유사도](study/programmers/lv0/120903/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-24 | [n의 배수 고르기](study/programmers/lv0/120905/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-24 | [369게임](study/programmers/lv0/120891/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 
 현황은 기존 notes.md에 적힌 결과를 연결했습니다. 본인 보고·샘플 테스트·최종 채점 사진의 범위는 각 기록에서 구분합니다. 미확인은 아직 반영된 기록이 없다는 뜻으로, 미풀이를 단정하지 않습니다.
 
