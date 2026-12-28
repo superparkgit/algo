@@ -18,11 +18,11 @@
 - 과제·두 사람 풀이·사진·현황·복습 기록은 `pair-study`에 모읍니다. 업로드와 PR 순서는 아래 브랜치 안내를 따릅니다.
 - **Lv.0 전체 완료 → Lv.1 전체 완료 → Lv.2** 순서로 진행합니다. AI 참고 코드·샘플 성공을 최종 채점 또는 레벨 완료로 집계하지 않습니다.
 
-## 오늘의 3문제 · 2026-12-28
+## 오늘의 3문제 · 2026-12-29
 
-1. [한 번만 등장한 문자](study/programmers/lv0/120896/README.md)
-2. [약수 구하기](study/programmers/lv0/120897/README.md)
-3. [숫자 찾기](study/programmers/lv0/120904/README.md)
+1. [문자열 정렬하기 (2)](study/programmers/lv0/120911/README.md)
+2. [7의 개수](study/programmers/lv0/120912/README.md)
+3. [잘라서 배열로 저장하기](study/programmers/lv0/120913/README.md)
 
 ## 과제 · 풀이 현황
 
@@ -76,6 +76,9 @@
 | 2026-12-28 | [한 번만 등장한 문자](study/programmers/lv0/120896/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 | 2026-12-28 | [약수 구하기](study/programmers/lv0/120897/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 | 2026-12-28 | [숫자 찾기](study/programmers/lv0/120904/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-29 | [문자열 정렬하기 (2)](study/programmers/lv0/120911/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-29 | [7의 개수](study/programmers/lv0/120912/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
+| 2026-12-29 | [잘라서 배열로 저장하기](study/programmers/lv0/120913/README.md) | 미확인 | 미확인 | 미확인 | 미확인 |
 
 현황은 기존 notes.md에 적힌 결과를 연결했습니다. 본인 보고·샘플 테스트·최종 채점 사진의 범위는 각 기록에서 구분합니다. 미확인은 아직 반영된 기록이 없다는 뜻으로, 미풀이를 단정하지 않습니다.
 
